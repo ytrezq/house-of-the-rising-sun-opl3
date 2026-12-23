@@ -8,4 +8,4 @@ Files:
 - `House of the Rising Sun - OPL3.flac` / `.mp3` : render of the MIDI with the bank, in one run of adlmidiplay.
 - `SHA256SUMS` : SHA-256 checksums. Check with `sha256sum -c SHA256SUMS`.
 
-Note: the render was made with a modified libADLMIDI (native 49716 Hz output, voices of the same note on the same sample). It has not been listened to by its author, only measured.
+Note: the render was made with a modified libADLMIDI (native 49716 Hz output, voices of the same note on the same sample).
